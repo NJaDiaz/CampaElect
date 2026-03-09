@@ -6,7 +6,7 @@ El sitio fue diseñado como una página informativa y accesible para que los ciu
 
 ## Demo
 
-https://tu-demo.com
+https://potreroactivo.online/
 
 ## Tecnologías
 
